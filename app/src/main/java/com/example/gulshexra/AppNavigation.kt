@@ -70,14 +70,12 @@ fun FirstPage(navController: NavController) {
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
-                        .height(60.dp)
+                        .height(40.dp)
                         .background(Color.Gray)
                 )
             }
             items(items = personList) {
-                PersonCard(it, onCardClicked = {
-                    navController.run { navigate(Second(name = )) }
-                })
+                PersonCard(it, navController)
             }
         }
 
@@ -104,7 +102,7 @@ fun SecondPage(navController: NavController, name: String) {
     }
 }
 @Composable
-fun PersonCard(person: PersonModel, onCardClicked:()-> Unit) {
+fun PersonCard(person: PersonModel, onCardClicked: NavController) {
     Card(
         modifier = Modifier
             .fillMaxSize()
