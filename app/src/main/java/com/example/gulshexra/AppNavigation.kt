@@ -70,7 +70,7 @@ fun FirstPage(navController: NavController) {
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
-                        .height(40.dp)
+                        .height(50.dp)
                         .background(Color.Gray)
                 )
             }
